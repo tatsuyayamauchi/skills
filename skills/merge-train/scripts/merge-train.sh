@@ -115,6 +115,9 @@ start_runner() {
   # エージェントのセッションや端末が終わっても動き続けるよう、nohup で切り離す。
   nohup "$dir/merge-train.sh" "${args[@]}" >> "$logf" 2>&1 < /dev/null &
   disown 2>/dev/null
+  # pid は runner が自分で書くので、書かれるまで待ってから戻る（すぐ後の wait・status が「止まっている」と見ないように）。
+  local n=0
+  until runner_alive || [ $n -ge 50 ]; do sleep 0.1; n=$((n + 1)); done
   log "runner を起動した（pid $!、ログ: ${logf}）"
 }
 
