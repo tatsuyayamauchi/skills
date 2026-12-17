@@ -1,0 +1,16 @@
+{
+  "name": "tatsuyayamauchi-skills",
+  "owner": {
+    "name": "tatsuyayamauchi"
+  },
+  "metadata": {
+    "description": "tatsuyayamauchi が作ったエージェントのスキル集（Claude Code・Codex 共用）"
+  },
+  "plugins": [
+    {
+      "name": "tatsuyayamauchi",
+      "source": "./",
+      "description": "tatsuyayamauchi が作ったエージェントのスキル集"
+    }
+  ]
+}

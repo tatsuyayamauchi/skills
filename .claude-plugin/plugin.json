@@ -1,0 +1,10 @@
+{
+  "name": "tatsuyayamauchi",
+  "version": "0.1.0",
+  "description": "tatsuyayamauchi が作ったエージェントのスキル集",
+  "author": {
+    "name": "tatsuyayamauchi"
+  },
+  "repository": "https://github.com/tatsuyayamauchi/skills",
+  "license": "MIT"
+}
